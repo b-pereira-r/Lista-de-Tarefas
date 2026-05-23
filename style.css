@@ -1,0 +1,65 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #b1b7b875;
+    margin: 0;
+    padding: 20px;
+}
+h1 {
+    font-family: Doto;
+    text-align: center;
+    color: #536b9c98;
+}
+#taskForm {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+#taskInput {
+    padding: 10px;
+    width: 300px;
+    border: 1px solid #b5bcbd;
+    border-radius: 4px;
+    border-radius: 50px;
+}
+#addBtn {
+    padding: 10px 15px;
+    margin-left: 10px;
+    border: none;
+    background: #536b9c98;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+    border-radius: 50px;
+}
+#addBtn:hover {
+    background: #3a366d;
+}
+ul {
+    list-style: none;
+    padding: 0;
+    max-width: 500px;
+    margin: auto;
+}
+li {
+    background: #a3abac75;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.done {
+    text-decoration: line-through;
+    color: gray;
+}
+.actions button {
+    margin-left: 5px;
+    border: none;
+    padding: 5px 8px;
+    border-radius: 50px;
+    cursor: pointer;
+}
+.editBtn { background: #42289e83; color: white;}
+.deleteBtn { background: #42289e83; color: white;}
+.doneBtn { background: #42289e83; color: white;}
